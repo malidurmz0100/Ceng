@@ -4,4 +4,4 @@ Fotoğraflar benim tarafımdan çekilmiştir.
 Fotoğrafları ön plana  çıkarmak için tasarımı sade tutmaya çalıştım   
 
 
-## Sitenin linki --->[https://malidurmz0100.github.io/Ceng/]<---
+## Sitenin linki ---> https://malidurmz0100.github.io/Ceng <---
